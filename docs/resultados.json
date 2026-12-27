@@ -1,0 +1,140 @@
+{
+  "browser": "147.0.7727.0",
+  "checks": [
+    {
+      "id": "1440 O1–6",
+      "details": {
+        "wiring": 5785,
+        "triangles": 72692
+      }
+    },
+    {
+      "id": "O · reproducción y pausa",
+      "details": 6
+    },
+    {
+      "id": "1440 A1–4",
+      "details": [
+        10116,
+        12264,
+        21181,
+        3337
+      ]
+    },
+    {
+      "id": "1440 R1–3",
+      "details": {
+        "nightDiff": 133149,
+        "clippedMaterials": 32
+      }
+    },
+    {
+      "id": "R4 · giro",
+      "details": 360
+    },
+    {
+      "id": "1440 R5",
+      "details": [
+        0,
+        1.78,
+        5.09
+      ]
+    },
+    {
+      "id": "1440 E1–4",
+      "details": {
+        "viewsDiff": 28100,
+        "deltaY": 16.75
+      }
+    },
+    {
+      "id": "390 O1–6",
+      "details": {
+        "wiring": 6984,
+        "triangles": 72692
+      }
+    },
+    {
+      "id": "390 A1–4",
+      "details": [
+        5121,
+        6435,
+        15421,
+        2305
+      ]
+    },
+    {
+      "id": "390 R1–3",
+      "details": {
+        "nightDiff": 135277,
+        "clippedMaterials": 32
+      }
+    },
+    {
+      "id": "390 R5",
+      "details": [
+        0,
+        1.78,
+        5.09
+      ]
+    },
+    {
+      "id": "390 E1–4",
+      "details": {
+        "viewsDiff": 20069,
+        "deltaY": 16.75
+      }
+    },
+    {
+      "id": "Sin JavaScript",
+      "details": "Instrucciones visibles"
+    }
+  ],
+  "shots": [
+    "artifacts/1440-casa.png",
+    "artifacts/1440-cimiento.png",
+    "artifacts/1440-agua.png",
+    "artifacts/1440-redes.png",
+    "artifacts/1440-acabados.png",
+    "artifacts/1440-sin-0.png",
+    "artifacts/1440-sin-1.png",
+    "artifacts/1440-sin-2.png",
+    "artifacts/1440-sin-3.png",
+    "artifacts/1440-parrilla.png",
+    "artifacts/1440-dia.png",
+    "artifacts/1440-tarde.png",
+    "artifacts/1440-noche.png",
+    "artifacts/1440-dia-restaurado.png",
+    "artifacts/1440-separacion.png",
+    "artifacts/1440-corte.png",
+    "artifacts/1440-sala.png",
+    "artifacts/1440-cocina.png",
+    "artifacts/1440-torre.png",
+    "artifacts/1440-inventario.png",
+    "artifacts/1440-piso-7.png",
+    "artifacts/1440-piso-2.png",
+    "artifacts/390-casa.png",
+    "artifacts/390-cimiento.png",
+    "artifacts/390-agua.png",
+    "artifacts/390-redes.png",
+    "artifacts/390-acabados.png",
+    "artifacts/390-sin-0.png",
+    "artifacts/390-sin-1.png",
+    "artifacts/390-sin-2.png",
+    "artifacts/390-sin-3.png",
+    "artifacts/390-parrilla.png",
+    "artifacts/390-dia.png",
+    "artifacts/390-tarde.png",
+    "artifacts/390-noche.png",
+    "artifacts/390-dia-restaurado.png",
+    "artifacts/390-separacion.png",
+    "artifacts/390-corte.png",
+    "artifacts/390-sala.png",
+    "artifacts/390-cocina.png",
+    "artifacts/390-torre.png",
+    "artifacts/390-inventario.png",
+    "artifacts/390-piso-7.png",
+    "artifacts/390-piso-2.png"
+  ],
+  "errors": []
+}
